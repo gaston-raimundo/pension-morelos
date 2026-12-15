@@ -1,3 +1,8 @@
+# Este workflow corre en GitHub Actions (github.com/gaston-raimundo/pension-morelos).
+# El repo de Gitea del homelab (tonga03/pension-morelos) es solo una copia de respaldo:
+# ahí Actions está desactivado y no hay runner (2026-12-01), así que este archivo no
+# corre en Gitea. Si algún día el CI pasa a Gitea: activar Actions en el repo y
+# agregar un runner de repo en la VM 201 (homelab: proxmox/pve-b/vm-201-gestion/act-runner.md).
 name: Deploy to GitHub Pages
 
 on:
