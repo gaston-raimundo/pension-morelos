@@ -3,10 +3,10 @@
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://pensionmorelos.com.ar";
 
-export const PHONE_DISPLAY = "3794 377379";
-export const PHONE_INTL = "+54 9 379 437-7379";
+export const PHONE_DISPLAY = "3777 391555";
+export const PHONE_INTL = "+54 9 3777 391555";
 export const WA_URL =
-  "https://wa.me/5493794377379?text=Hola!%20Quiero%20info%20de%20la%20Pensi%C3%B3n%20Universitaria%20Morelos";
+  "https://wa.me/5493777391555?text=Hola!%20Quiero%20info%20de%20la%20Pensi%C3%B3n%20Universitaria%20Morelos";
 export const EMAIL = "contacto@pensionmorelos.com.ar";
 export const IG_HANDLE = "@pu.morelos";
 export const IG_URL = "https://www.instagram.com/pu.morelos/";
